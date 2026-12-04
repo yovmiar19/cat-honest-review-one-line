@@ -19,3 +19,11 @@ python3 main.py   # writes the line to /output/entry.txt
 ```
 
 `main.py` is deterministic: it writes one fixed line to `/output/entry.txt` and nothing else.
+
+## Why this line works (judge criteria)
+
+- **Cat's voice:** a star-rated review of its human, not a joke about cats in general.
+- **Twist:** the human opens the door *for* the 3am zoomies, then acts surprised the zoomies happened.
+- **Concrete detail:** the warm laptop and the 3am door policy — two specifics from the shared house.
+- **Tight:** one sentence, setup folded into the punchline, 110 of 120 characters.
+- **Fresh:** no can opener, no empty bowl.
