@@ -1,10 +1,10 @@
 # One Line Only: Your Cat's Honest Review of You
 
-[![One Line Only: Your Cat's Honest Review of You](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/yovmiar19/cat-honest-review-one-line/rank.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/yovmiar19/cat-honest-review-one-line/reward.svg)](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![One Line Only: Your Cat's Honest Review of You](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/yovmiar19/cat-honest-review-one-line/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/yovmiar19/cat-honest-review-one-line/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-Entry for the [make.fun](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af) bounty **"One Line Only: Your Cat's Honest Review of You"** — write one line, at most 120 characters: the honest review a cat would give its human.
+Entry for the [make.fun](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af) bounty **"One Line Only: Your Cat's Honest Review of You"** — write one line, at most 120 characters: the honest review a cat would give its human.
 
 ## The line
 
